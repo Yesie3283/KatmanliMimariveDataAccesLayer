@@ -1,0 +1,6 @@
+C:\Users\Yusuf Ekrem\Source\Repos\KatmanliMimari\VeriErisimKatmanii\bin\Debug\VeriErisimKatmanii.dll
+C:\Users\Yusuf Ekrem\Source\Repos\KatmanliMimari\VeriErisimKatmanii\bin\Debug\VeriErisimKatmanii.pdb
+C:\Users\Yusuf Ekrem\Source\Repos\KatmanliMimari\VeriErisimKatmanii\obj\Debug\VeriErisimKatmanii.csproj.AssemblyReference.cache
+C:\Users\Yusuf Ekrem\Source\Repos\KatmanliMimari\VeriErisimKatmanii\obj\Debug\VeriErisimKatmanii.csproj.CoreCompileInputs.cache
+C:\Users\Yusuf Ekrem\Source\Repos\KatmanliMimari\VeriErisimKatmanii\obj\Debug\VeriErisimKatmanii.dll
+C:\Users\Yusuf Ekrem\Source\Repos\KatmanliMimari\VeriErisimKatmanii\obj\Debug\VeriErisimKatmanii.pdb

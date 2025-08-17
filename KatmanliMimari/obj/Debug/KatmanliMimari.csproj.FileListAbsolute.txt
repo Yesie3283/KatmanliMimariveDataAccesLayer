@@ -1,0 +1,10 @@
+C:\Users\Yusuf Ekrem\Source\Repos\KatmanliMimari\KatmanliMimari\bin\Debug\KatmanliMimari.exe.config
+C:\Users\Yusuf Ekrem\Source\Repos\KatmanliMimari\KatmanliMimari\bin\Debug\KatmanliMimari.exe
+C:\Users\Yusuf Ekrem\Source\Repos\KatmanliMimari\KatmanliMimari\bin\Debug\KatmanliMimari.pdb
+C:\Users\Yusuf Ekrem\Source\Repos\KatmanliMimari\KatmanliMimari\bin\Debug\VeriErisimKatmanii.dll
+C:\Users\Yusuf Ekrem\Source\Repos\KatmanliMimari\KatmanliMimari\bin\Debug\VeriErisimKatmanii.pdb
+C:\Users\Yusuf Ekrem\Source\Repos\KatmanliMimari\KatmanliMimari\obj\Debug\KatmanliMimari.csproj.AssemblyReference.cache
+C:\Users\Yusuf Ekrem\Source\Repos\KatmanliMimari\KatmanliMimari\obj\Debug\KatmanliMimari.csproj.CoreCompileInputs.cache
+C:\Users\Yusuf Ekrem\Source\Repos\KatmanliMimari\KatmanliMimari\obj\Debug\Katmanli.CE2DE2A3.Up2Date
+C:\Users\Yusuf Ekrem\Source\Repos\KatmanliMimari\KatmanliMimari\obj\Debug\KatmanliMimari.exe
+C:\Users\Yusuf Ekrem\Source\Repos\KatmanliMimari\KatmanliMimari\obj\Debug\KatmanliMimari.pdb
